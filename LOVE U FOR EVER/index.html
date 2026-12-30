@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#14030a">
+<meta property="og:title" content="A surprise for you 🎁">
+<title>Abdallah &amp; Habiba</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="locked">
+<canvas id="sky" aria-hidden="true"></canvas>
+
+<section id="gate">
+  <div class="lights"></div>
+  <button class="gift" aria-label="Open the gift"><span class="glow"></span><span class="base"></span><span class="lid"></span></button>
+  <h1 class="script gold" data-t="names"></h1>
+  <p data-t="greeting"></p>
+  <button class="btn" id="open">Open Your Surprise 🎁</button>
+</section>
+
+<main inert>
+  <header class="hero">
+    <div class="lights"></div>
+    <div class="arch"><img src="photos/photo-17.webp" alt="Abdallah and Habiba in golden evening light"></div>
+    <h2 class="script gold reveal" data-t="heroLine"></h2>
+    <a class="cue" href="#memories">Scroll through our story<i></i></a>
+  </header>
+
+  <section id="memories">
+    <h2 class="script gold reveal">Our 16 memories</h2>
+    <p class="sub">Tap a photo to see it up close</p>
+    <div id="gallery"></div>
+  </section>
+
+  <section id="songs">
+    <h2 class="script gold reveal">Our songs</h2>
+    <div class="player">
+      <div class="wave" aria-hidden="true"></div>
+      <p id="title" aria-live="polite"></p>
+      <input id="seek" type="range" min="0" max="1000" value="0" aria-label="Song position">
+      <div class="times"><span id="cur">0:00</span><span id="dur">0:00</span></div>
+      <div class="controls">
+        <button id="prev" aria-label="Previous song"><svg viewBox="0 0 24 24"><path d="M6 5h2v14H6zM20 5v14L9 12z"/></svg></button>
+        <button id="play" class="pp" aria-label="Play or pause"></button>
+        <button id="next" aria-label="Next song"><svg viewBox="0 0 24 24"><path d="M16 5h2v14h-2zM4 5l11 7-11 7z"/></svg></button>
+      </div>
+    </div>
+  </section>
+
+  <section id="letter">
+    <h2 class="script gold reveal">A letter to Habiba</h2>
+    <div class="env" aria-hidden="true"><i class="paper"></i><i class="front"></i><i class="flap"></i><b class="seal">A&amp;H</b></div>
+    <button class="btn" id="read">Read My Letter 💌</button>
+    <article class="card" hidden>
+      <p class="script big" data-t="opening"></p>
+      <p class="text" data-t="letter"></p>
+      <p class="sign">Forever yours,<br><span class="script big">Abdallah ❤️</span></p>
+    </article>
+  </section>
+
+  <section id="finale">
+    <p class="year gold" aria-hidden="true">2027</p>
+    <h2 class="script gold reveal">Another year, another chapter with you.</h2>
+    <button class="btn" id="last">One Last Surprise ✨</button>
+    <div class="final" hidden><p data-t="finalMessage"></p><p class="script big gold" data-t="names"></p></div>
+  </section>
+</main>
+
+<button id="mini" class="pp" aria-label="Play or pause music" hidden></button>
+
+<dialog id="viewer" aria-label="Photo viewer">
+  <button class="x" aria-label="Close">✕</button>
+  <figure><img alt=""><figcaption class="script"></figcaption></figure>
+  <nav><button data-d="-1" aria-label="Previous photo">‹</button><span></span><button data-d="1" aria-label="Next photo">›</button></nav>
+</dialog>
+
+<script src="content.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
